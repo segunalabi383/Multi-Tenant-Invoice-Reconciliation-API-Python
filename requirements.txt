@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+strawberry-graphql[fastapi]
+sqlalchemy
+pydantic
+pytest
+httpx
+psycopg[binary]
